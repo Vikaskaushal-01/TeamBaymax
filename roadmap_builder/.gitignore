@@ -1,0 +1,38 @@
+# DevMap — Deployment Files & Config
+
+## Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+## Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+## IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Secrets (NEVER commit real keys)
+.env
+
+## Streamlit secrets (for local dev only)
+# .streamlit/secrets.toml
+
+## Data
+*.log

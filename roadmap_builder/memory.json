@@ -1,0 +1,1656 @@
+{
+  "users": {
+    "nikki": {
+      "email": "niki@gmail.com",
+      "created": "2026-03-16 09:42:19.402566",
+      "last_login": "2026-03-16 09:42:30.830716"
+    },
+    "nitika": {
+      "email": "",
+      "created": "2026-03-16 10:17:50.463788",
+      "last_login": "2026-03-16 11:08:25.474554"
+    }
+  },
+  "roadmaps": {
+    "nikki": [
+      {
+        "topic": "python",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to Python",
+              "desc": "Basic syntax and data types",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "Variables and Data Types",
+              "desc": "Understanding variables, strings, numbers, and booleans",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "Control Structures",
+              "desc": "If-else statements, for loops, and while loops",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "Functions",
+              "desc": "Defining and calling reusable functions",
+              "level": "beginner"
+            },
+            {
+              "id": "5",
+              "label": "Lists and Tuples",
+              "desc": "Working with collections of data",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "Dictionaries and Sets",
+              "desc": "Understanding key-value pairs and unique elements",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "Object-Oriented Programming",
+              "desc": "Classes, objects, inheritance, and polymorphism",
+              "level": "intermediate"
+            },
+            {
+              "id": "8",
+              "label": "File Input/Output and Modules",
+              "desc": "Reading and writing files, and importing modules",
+              "level": "intermediate"
+            },
+            {
+              "id": "9",
+              "label": "Error Handling and Debugging",
+              "desc": "Try-except blocks, error types, and debugging techniques",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "Advanced Topics",
+              "desc": "Generators, decorators, and asynchronous programming",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to Python",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=jjmcj6w2m7c",
+                "https://www.youtube.com/watch?v=rfscvs4vt3w"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/index.html",
+                "https://www.codecademy.com/learn/learn-python"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "Variables and Data Types",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=kb8qfxa5kxg",
+                "https://www.youtube.com/watch?v=n9k9q4dxd9a"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/python/python_variables.asp",
+                "https://realpython.com/python-data-types/"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "Control Structures",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=6pt8gj1xq8c",
+                "https://www.youtube.com/watch?v=qu4f4mc21yk"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/controlflow.html",
+                "https://www.tutorialspoint.com/python/python_control_structure.htm"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "Functions",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=9os5bbxnm5g",
+                "https://www.youtube.com/watch?v=9qs5nhktw5g"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+                "https://www.w3schools.com/python/python_functions.asp"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "Lists and Tuples",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=5cv4l8cnl6s",
+                "https://www.youtube.com/watch?v=hhk3t8hozxi"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/datastructures.html",
+                "https://www.tutorialspoint.com/python/python_lists.htm"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "Dictionaries and Sets",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=xe1uzjc6m4c",
+                "https://www.youtube.com/watch?v=9d6w44kvk2c"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/datastructures.html",
+                "https://www.w3schools.com/python/python_dictionaries.asp"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "Object-Oriented Programming",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=eirjjy3axr4",
+                "https://www.youtube.com/watch?v=wfcijib8ycs"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/classes.html",
+                "https://realpython.com/python-object-oriented-programming/"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "File Input/Output and Modules",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=uh2wk8ex9jg",
+                "https://www.youtube.com/watch?v=r6yhx6quzck"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/inputoutput.html",
+                "https://www.tutorialspoint.com/python/python_files_io.htm"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "Error Handling and Debugging",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=niyb6qszh7c",
+                "https://www.youtube.com/watch?v=3ssz4p5rhf4"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/errors.html",
+                "https://realpython.com/python-debugging-pdb/"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Advanced Topics",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=bjn9xgj6utk",
+                "https://www.youtube.com/watch?v=fk4p6uwf5u8"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/stdlib.html",
+                "https://realpython.com/python-asyncio/"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 09:42:51.381846"
+      }
+    ],
+    "nitika": [
+      {
+        "topic": "java",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to Java",
+              "desc": "Learn the basics of Java, its history, and features",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "Java Syntax",
+              "desc": "Understand the syntax and data types in Java",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "Object-Oriented Programming in Java",
+              "desc": "Learn about classes, objects, inheritance, polymorphism, and encapsulation",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "Java Control Structures",
+              "desc": "Understand if-else statements, switch statements, loops, and arrays",
+              "level": "beginner"
+            },
+            {
+              "id": "5",
+              "label": "Java Methods and Functions",
+              "desc": "Learn about method overloading, method overriding, and lambda expressions",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "Java Collections Framework",
+              "desc": "Understand lists, sets, maps, and other collections in Java",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "Java Stream API",
+              "desc": "Learn about the Stream API, its benefits, and how to use it",
+              "level": "intermediate"
+            },
+            {
+              "id": "8",
+              "label": "Java Multithreading",
+              "desc": "Understand threads, synchronization, and concurrency in Java",
+              "level": "advanced"
+            },
+            {
+              "id": "9",
+              "label": "Java Networking",
+              "desc": "Learn about sockets, TCP/IP, and HTTP in Java",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "Java Best Practices and Design Patterns",
+              "desc": "Understand SOLID principles, design patterns, and best practices for Java development",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to Java",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=eIrMbAQSU34",
+                "https://www.youtube.com/watch?v=Hl-ZZyKtRmQ"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/index.html",
+                "https://www.tutorialspoint.com/java/index.htm"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "Java Syntax",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=V7n9qB6FXUQ",
+                "https://www.youtube.com/watch?v=44gj7Ck0x3c"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/index.html",
+                "https://www.w3schools.com/java/default.asp"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "Object-Oriented Programming in Java",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=K3m4Y0-9UPg",
+                "https://www.youtube.com/watch?v=mRt8Zee4oQY"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/concepts/index.html",
+                "https://www.tutorialspoint.com/java/java_object_oriented.htm"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "Java Control Structures",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=yH6e6fTt5Ko",
+                "https://www.youtube.com/watch?v=8qZz6Z9v7Gc"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/flow.html",
+                "https://www.w3schools.com/java/java_conditions.asp"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "Java Methods and Functions",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=V7n9qB6FXUQ",
+                "https://www.youtube.com/watch?v=44gj7Ck0x3c"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/javaOO/methods.html",
+                "https://www.tutorialspoint.com/java/java_methods.htm"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "Java Collections Framework",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=QBr3cY9Z8oI",
+                "https://www.youtube.com/watch?v=V7n9qB6FXUQ"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/collections/index.html",
+                "https://www.tutorialspoint.com/java/java_collections.htm"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "Java Stream API",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=QBr3cY9Z8oI",
+                "https://www.youtube.com/watch?v=1q3P5XpHvO4"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/collections/streams/index.html",
+                "https://www.tutorialspoint.com/java/java_stream_api.htm"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "Java Multithreading",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=QBr3cY9Z8oI",
+                "https://www.youtube.com/watch?v=1q3P5XpHvO4"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html",
+                "https://www.tutorialspoint.com/java/java_multithreading.htm"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "Java Networking",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=V7n9qB6FXUQ",
+                "https://www.youtube.com/watch?v=44gj7Ck0x3c"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/networking/index.html",
+                "https://www.tutorialspoint.com/java/java_networking.htm"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Java Best Practices and Design Patterns",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=QBr3cY9Z8oI",
+                "https://www.youtube.com/watch?v=1q3P5XpHvO4"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/tutorial/java/index.html",
+                "https://www.tutorialspoint.com/java/java_design_patterns.htm"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 10:26:30.348567"
+      },
+      {
+        "topic": "dsa",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to DSA",
+              "desc": "Introduction to Data Structures and Algorithms",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "Big-O Notation",
+              "desc": "Understanding time and space complexity",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "Arrays and Vectors",
+              "desc": "Basic data structures",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "Linked Lists",
+              "desc": "Singly and doubly linked lists",
+              "level": "intermediate"
+            },
+            {
+              "id": "5",
+              "label": "Stacks and Queues",
+              "desc": "Implementation and applications",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "Trees",
+              "desc": "Basic tree data structures",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "Graphs",
+              "desc": "Introduction to graph theory",
+              "level": "advanced"
+            },
+            {
+              "id": "8",
+              "label": "Sorting Algorithms",
+              "desc": "Bubble sort, selection sort, insertion sort, merge sort, quick sort",
+              "level": "intermediate"
+            },
+            {
+              "id": "9",
+              "label": "Searching Algorithms",
+              "desc": "Linear search, binary search",
+              "level": "intermediate"
+            },
+            {
+              "id": "10",
+              "label": "Dynamic Programming",
+              "desc": "Introduction to dynamic programming",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "6",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to DSA",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=rVfjZrqoQ7o",
+                "https://www.youtube.com/watch?v=Um6TIevZsjQ"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/data-structures/',\n            \"https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "Big-O Notation",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=V6mKVRyytHY",
+                "https://www.youtube.com/watch?v=Mo4cesq9fXM"
+              ],
+              "web_links": [
+                "https://www.bigocheatsheet.com/",
+                "https://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "Arrays and Vectors",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=8Ko3gdJJZ0A",
+                "https://www.youtube.com/watch?v=N5p1eoyxK8E"
+              ],
+              "web_links": [
+                "https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html",
+                "https://docs.python.org/3/tutorial/datastructures.html"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "Linked Lists",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=2b6O7K3p-3k",
+                "https://www.youtube.com/watch?v=LLaT9t6tYbg"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/data-structures/linked-list/",
+                "https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.linkedlist-1"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "Stacks and Queues",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=wjI1WNcIntg",
+                "https://www.youtube.com/watch?v=okrXT4Z7DpM"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/stack-data-structure/",
+                "https://docs.python.org/3/library/queue.html"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "Trees",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=6oL-AC2KjF8",
+                "https://www.youtube.com/watch?v=9zYX9bNMfp0"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/binary-tree-data-structure/",
+                "https://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "Graphs",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=gXgEDydtLV8",
+                "https://www.youtube.com/watch?v=AfSk2xZdFPI"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/",
+                "https://networkx.github.io/documentation/stable/"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "Sorting Algorithms",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4YQ4ljab8pw",
+                "https://www.youtube.com/watch?v=T0yzrZl1c0s"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/sorting-algorithms/",
+                "https://docs.python.org/3/library/functools.html#functools.total_ordering"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "Searching Algorithms",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=3Y5R1fFkcWY",
+                "https://www.youtube.com/watch?v=4W5F4x9T3KQ"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/searching-algorithms/",
+                "https://docs.python.org/3/library/bisect.html"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Dynamic Programming",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=mmjDZGSrd1Q",
+                "https://www.youtube.com/watch?v=1POQY_5A1jY"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/dynamic-programming/",
+                "https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.process"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 10:33:26.367954"
+      },
+      {
+        "topic": "css",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to CSS",
+              "desc": "Learning the basics of CSS, including selectors, properties, and values",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "CSS Selectors",
+              "desc": "Understanding how to target HTML elements using CSS selectors",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "CSS Properties",
+              "desc": "Learning about different CSS properties, such as color, font, and layout",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "CSS Box Model",
+              "desc": "Understanding the box model and how to work with margins, borders, and padding",
+              "level": "intermediate"
+            },
+            {
+              "id": "5",
+              "label": "CSS Layout",
+              "desc": "Learning about different layout techniques, including flexbox and grid",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "Responsive Web Design",
+              "desc": "Creating responsive websites that adapt to different screen sizes and devices",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "CSS Preprocessors",
+              "desc": "Learning about CSS preprocessors like Sass and Less",
+              "level": "advanced"
+            },
+            {
+              "id": "8",
+              "label": "CSS Frameworks",
+              "desc": "Understanding how to use popular CSS frameworks like Bootstrap and Tailwind CSS",
+              "level": "advanced"
+            },
+            {
+              "id": "9",
+              "label": "CSS Animations and Transitions",
+              "desc": "Creating animations and transitions using CSS",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "CSS Best Practices",
+              "desc": "Learning about best practices for writing clean, efficient, and maintainable CSS code",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to CSS",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=1Rs2ND7ryYc",
+                "https://www.youtube.com/watch?v=UbK8x4T7vc4"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS",
+                "https://www.w3schools.com/css/"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "CSS Selectors",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=w3H2vK6y6GQ",
+                "https://www.youtube.com/watch?v=8kKcqj_0erM"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors",
+                "https://www.w3schools.com/css/css_selectors.asp"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "CSS Properties",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=6cVt1K3zXQo",
+                "https://www.youtube.com/watch?v=B2N4nFMSj5E"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties",
+                "https://www.w3schools.com/css/css_properties.asp"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "CSS Box Model",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=7w1u0u8Tf8k",
+                "https://www.youtube.com/watch?v=Jx3f2vP7l2w"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model",
+                "https://www.w3schools.com/css/css_boxmodel.asp"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "CSS Layout",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=79cP8_SpQOo",
+                "https://www.youtube.com/watch?v=H6b1m9z-7Uk"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS/Layout",
+                "https://www.w3schools.com/css/css_layout.asp"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "Responsive Web Design",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=2KL-z9A56SQ",
+                "https://www.youtube.com/watch?v=iQ6nZ6fP0Zk"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design",
+                "https://www.w3schools.com/css/css_rwd_intro.asp"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "CSS Preprocessors",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4jV4UzP1j0Q",
+                "https://www.youtube.com/watch?v=yKopto5a1hA"
+              ],
+              "web_links": [
+                "https://sass-lang.com/",
+                "https://lesscss.org/"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "CSS Frameworks",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=gqOEoUR5RHg",
+                "https://www.youtube.com/watch?v=UBOj6rqRUME"
+              ],
+              "web_links": [
+                "https://getbootstrap.com/",
+                "https://tailwindcss.com/"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "CSS Animations and Transitions",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=jgw82fx8ZMI",
+                "https://www.youtube.com/watch?v=8d5uGZuZ3jM"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations",
+                "https://www.w3schools.com/css/css3_animations.asp"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "CSS Best Practices",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=0X1_N1yjE2A",
+                "https://www.youtube.com/watch?v=7r2Z_l2v8kA"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS#best_practices",
+                "https://www.w3schools.com/css/css_best_practices.asp"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 10:41:56.245431"
+      },
+      {
+        "topic": "html",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to HTML",
+              "desc": "Basic overview of HTML and its importance",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "HTML Syntax and Structure",
+              "desc": "Understanding HTML tags, attributes, and document structure",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "HTML Elements",
+              "desc": "Learning about different types of HTML elements (headings, paragraphs, links, etc.)",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "HTML Lists and Tables",
+              "desc": "Creating ordered and unordered lists, and understanding table structure",
+              "level": "beginner"
+            },
+            {
+              "id": "5",
+              "label": "HTML Forms",
+              "desc": "Creating forms with input fields, buttons, and other form elements",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "HTML Semantic Elements",
+              "desc": "Understanding the use of semantic elements for better structure and accessibility",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "HTML Multimedia and Embeds",
+              "desc": "Adding images, audio, and video to web pages, and embedding external content",
+              "level": "intermediate"
+            },
+            {
+              "id": "8",
+              "label": "HTML Accessibility",
+              "desc": "Understanding and implementing accessibility features in HTML",
+              "level": "intermediate"
+            },
+            {
+              "id": "9",
+              "label": "HTML Microformats and Microdata",
+              "desc": "Using microformats and microdata to add semantic meaning to HTML content",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "Advanced HTML Topics",
+              "desc": "Exploring advanced HTML features, such as web storage, web workers, and more",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to HTML",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=UBhQG_vQNF8",
+                "https://www.youtube.com/watch?v=bWPMSSsVdPk"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/HTML",
+                "https://www.w3schools.com/html/"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "HTML Syntax and Structure",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=Q33f5q5qj_8",
+                "https://www.youtube.com/watch?v=HgQKtD4f1iA"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_syntax.asp",
+                "https://developer.mozilla.org/en-US/docs/Web/HTML/Element"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "HTML Elements",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=J6U9m6dD3Uw",
+                "https://www.youtube.com/watch?v=QD8f9v3LJqU"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_elements.asp",
+                "https://developer.mozilla.org/en-US/docs/Web/HTML/Element"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "HTML Lists and Tables",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4F7mzRj7vX0",
+                "https://www.youtube.com/watch?v=OY9c1D_8d2Y"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_lists.asp",
+                "https://www.w3schools.com/html/html_tables.asp"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "HTML Forms",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=8uL2xvM7Q8A",
+                "https://www.youtube.com/watch?v=4X6g8F4xKlQ"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_forms.asp",
+                "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "HTML Semantic Elements",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4X6g8F4xKlQ",
+                "https://www.youtube.com/watch?v=LZhtJLx2h2A"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html5_semantic_elements.asp",
+                "https://developer.mozilla.org/en-US/docs/Web/HTML/Element"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "HTML Multimedia and Embeds",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=3iEnpX7X9Ig",
+                "https://www.youtube.com/watch?v=Zx5c3r5XvDQ"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_media.asp",
+                "https://developer.mozilla.org/en-US/docs/Web/HTML/Element"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "HTML Accessibility",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=HxttF3XwK0Q",
+                "https://www.youtube.com/watch?v=Q5tT5u8YlJc"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/html/html_accessibility.asp",
+                "https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "HTML Microformats and Microdata",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4uF2f4g3vKo",
+                "https://www.youtube.com/watch?v=3iEnpX7X9Ig"
+              ],
+              "web_links": [
+                "https://www.w3.org/TR/microdata/",
+                "https://microformats.org/"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Advanced HTML Topics",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=8uL2xvM7Q8A",
+                "https://www.youtube.com/watch?v=HxttF3XwK0Q"
+              ],
+              "web_links": [
+                "https://developer.mozilla.org/en-US/docs/Web/API",
+                "https://www.w3.org/TR/html52/"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 10:53:56.629165"
+      },
+      {
+        "topic": "python",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to Python",
+              "desc": "Basic syntax and data types",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "Control Structures",
+              "desc": "If-else statements, for loops, while loops",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "Functions",
+              "desc": "Defining and using functions",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "Lists and Tuples",
+              "desc": "Working with lists and tuples",
+              "level": "beginner"
+            },
+            {
+              "id": "5",
+              "label": "Dictionaries and Sets",
+              "desc": "Working with dictionaries and sets",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "Object-Oriented Programming",
+              "desc": "Classes, objects, inheritance",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "File Input/Output",
+              "desc": "Reading and writing files",
+              "level": "intermediate"
+            },
+            {
+              "id": "8",
+              "label": "Error Handling",
+              "desc": "Try-except blocks, error types",
+              "level": "intermediate"
+            },
+            {
+              "id": "9",
+              "label": "Regular Expressions",
+              "desc": "Pattern matching and text processing",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "Data Analysis with Pandas",
+              "desc": "Working with data frames and series",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to Python",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=JJmcL1N2KQs",
+                "https://www.youtube.com/watch?v=N4mEzFDjqtA"
+              ],
+              "web_links": [
+                "https://docs.python.org/3/tutorial/index.html",
+                "https://www.w3schools.com/python/"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "Control Structures",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=K9q4cP1X1qY",
+                "https://www.youtube.com/watch?v=6i78pWv3N3s"
+              ],
+              "web_links": [
+                "https://www.geeksforgeeks.org/python-if-else-statement/",
+                "https://www.tutorialspoint.com/python/python_if_else.htm"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "Functions",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=9Os6j5Tj83c",
+                "https://www.youtube.com/watch?v=1w9J2JyJmgc"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/python/python_functions.asp",
+                "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "Lists and Tuples",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=wpWg8Dw3qL4",
+                "https://www.youtube.com/watch?v=rbasThW0X8Q"
+              ],
+              "web_links": [
+                "https://www.tutorialspoint.com/python/python_lists.htm",
+                "https://www.geeksforgeeks.org/python-lists/"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "Dictionaries and Sets",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=6vM4X6f2JxM",
+                "https://www.youtube.com/watch?v=0eyL6yw1yN4"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/python/python_dictionaries.asp",
+                "https://www.geeksforgeeks.org/python-dictionary/"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "Object-Oriented Programming",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=Ej_02ICOIgs",
+                "https://www.youtube.com/watch?v=qiSCMNBIPxg"
+              ],
+              "web_links": [
+                "https://www.tutorialspoint.com/python/python_classes_objects.htm",
+                "https://docs.python.org/3/tutorial/classes.html"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "File Input/Output",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=Uh2ebFW8OYM",
+                "https://www.youtube.com/watch?v=IXj5qz0fjwQ"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/python/python_files.asp",
+                "https://www.geeksforgeeks.org/reading-writing-text-files-python/"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "Error Handling",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=NIWwJbo-9_8",
+                "https://www.youtube.com/watch?v=8ZTui1_9boA"
+              ],
+              "web_links": [
+                "https://www.tutorialspoint.com/python/python_exceptions.htm",
+                "https://docs.python.org/3/tutorial/errors.html"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "Regular Expressions",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=K8L6KVGG-7o",
+                "https://www.youtube.com/watch?v=sZz7Wt6rQFA"
+              ],
+              "web_links": [
+                "https://www.w3schools.com/python/python_regex.asp",
+                "https://docs.python.org/3/library/re.html"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Data Analysis with Pandas",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=vmEjb0WZQVo",
+                "https://www.youtube.com/watch?v=yzIMircGU5I"
+              ],
+              "web_links": [
+                "https://pandas.pydata.org/pandas-docs/stable/getting_started/tutorials.html",
+                "https://www.datacamp.com/tutorial/pandas-tutorial-python"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 11:01:32.697820"
+      },
+      {
+        "topic": "llm",
+        "data": {
+          "nodes": [
+            {
+              "id": "1",
+              "label": "Introduction to LLM",
+              "desc": "Learn the basics of Large Language Models",
+              "level": "beginner"
+            },
+            {
+              "id": "2",
+              "label": "Natural Language Processing",
+              "desc": "Understand NLP concepts and techniques",
+              "level": "beginner"
+            },
+            {
+              "id": "3",
+              "label": "Deep Learning Fundamentals",
+              "desc": "Learn the basics of deep learning and neural networks",
+              "level": "beginner"
+            },
+            {
+              "id": "4",
+              "label": "Transformer Architecture",
+              "desc": "Understand the transformer architecture and its applications",
+              "level": "intermediate"
+            },
+            {
+              "id": "5",
+              "label": "Language Model Training",
+              "desc": "Learn how to train a language model from scratch",
+              "level": "intermediate"
+            },
+            {
+              "id": "6",
+              "label": "LLM Applications",
+              "desc": "Explore various applications of LLMs such as text generation, summarization, and question answering",
+              "level": "intermediate"
+            },
+            {
+              "id": "7",
+              "label": "Fine-Tuning LLMs",
+              "desc": "Learn how to fine-tune pre-trained LLMs for specific tasks and domains",
+              "level": "advanced"
+            },
+            {
+              "id": "8",
+              "label": "Explainability and Interpretability",
+              "desc": "Understand how to interpret and explain the results of LLMs",
+              "level": "advanced"
+            },
+            {
+              "id": "9",
+              "label": "LLM Evaluation Metrics",
+              "desc": "Learn how to evaluate the performance of LLMs using various metrics",
+              "level": "advanced"
+            },
+            {
+              "id": "10",
+              "label": "Advanced LLM Topics",
+              "desc": "Explore advanced topics in LLM research such as multimodal learning and few-shot learning",
+              "level": "advanced"
+            }
+          ],
+          "edges": [
+            {
+              "source": "1",
+              "target": "2"
+            },
+            {
+              "source": "2",
+              "target": "3"
+            },
+            {
+              "source": "3",
+              "target": "4"
+            },
+            {
+              "source": "4",
+              "target": "5"
+            },
+            {
+              "source": "5",
+              "target": "6"
+            },
+            {
+              "source": "6",
+              "target": "7"
+            },
+            {
+              "source": "7",
+              "target": "8"
+            },
+            {
+              "source": "8",
+              "target": "9"
+            },
+            {
+              "source": "9",
+              "target": "10"
+            }
+          ],
+          "topics": [
+            {
+              "id": "1",
+              "name": "Introduction to LLM",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=kCC8iP8SYfM",
+                "https://www.youtube.com/watch?v=SyKWCmJYkfc"
+              ],
+              "web_links": [
+                "https://huggingface.co/docs/transformers/index",
+                "https://www.tensorflow.org/tutorials/text/transformer"
+              ]
+            },
+            {
+              "id": "2",
+              "name": "Natural Language Processing",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=OQQ-W_63UgQ",
+                "https://www.youtube.com/watch?v=FLZvOKSCkxY"
+              ],
+              "web_links": [
+                "https://www.nltk.org/book/",
+                "https://spacy.io/usage"
+              ]
+            },
+            {
+              "id": "3",
+              "name": "Deep Learning Fundamentals",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=aircAruvnKk",
+                "https://www.youtube.com/watch?v=wQ8BIBe0xGA"
+              ],
+              "web_links": [
+                "https://www.deeplearning.ai/",
+                "https://www.tensorflow.org/tutorials"
+              ]
+            },
+            {
+              "id": "4",
+              "name": "Transformer Architecture",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=iDulho9V6PM",
+                "https://www.youtube.com/watch?v=TQQlZhbCi4E"
+              ],
+              "web_links": [
+                "https://arxiv.org/abs/1706.03762",
+                "https://huggingface.co/docs/transformers/model"
+              ]
+            },
+            {
+              "id": "5",
+              "name": "Language Model Training",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4B9G2VwVt7g",
+                "https://www.youtube.com/watch?v=4Q8uY1P1vOY"
+              ],
+              "web_links": [
+                "https://www.tensorflow.org/tutorials/text/word2vec",
+                "https://huggingface.co/docs/transformers/training"
+              ]
+            },
+            {
+              "id": "6",
+              "name": "LLM Applications",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=TQQlZhbCi4E",
+                "https://www.youtube.com/watch?v=iDulho9V6PM"
+              ],
+              "web_links": [
+                "https://huggingface.co/models",
+                "https://www.tensorflow.org/tutorials/text"
+              ]
+            },
+            {
+              "id": "7",
+              "name": "Fine-Tuning LLMs",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=SyKWCmJYkfc",
+                "https://www.youtube.com/watch?v=kCC8iP8SYfM"
+              ],
+              "web_links": [
+                "https://huggingface.co/docs/transformers/training",
+                "https://www.tensorflow.org/tutorials/text/transformer"
+              ]
+            },
+            {
+              "id": "8",
+              "name": "Explainability and Interpretability",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=4Q8uY1P1vOY",
+                "https://www.youtube.com/watch?v=4B9G2VwVt7g"
+              ],
+              "web_links": [
+                "https://arxiv.org/abs/2004.14545",
+                "https://huggingface.co/docs/transformers/explainability"
+              ]
+            },
+            {
+              "id": "9",
+              "name": "LLM Evaluation Metrics",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=TQQlZhbCi4E",
+                "https://www.youtube.com/watch?v=iDulho9V6PM"
+              ],
+              "web_links": [
+                "https://huggingface.co/metrics",
+                "https://www.tensorflow.org/tutorials/text/metrics"
+              ]
+            },
+            {
+              "id": "10",
+              "name": "Advanced LLM Topics",
+              "yt_links": [
+                "https://www.youtube.com/watch?v=kCC8iP8SYfM",
+                "https://www.youtube.com/watch?v=SyKWCmJYkfc"
+              ],
+              "web_links": [
+                "https://arxiv.org/abs/2004.14545",
+                "https://huggingface.co/docs/transformers/advanced"
+              ]
+            }
+          ]
+        },
+        "created": "2026-03-16 11:08:51.519859"
+      }
+    ]
+  },
+  "conversations": {
+    "nikki": [
+      {
+        "role": "user",
+        "content": "hi "
+      },
+      {
+        "role": "assistant",
+        "content": "Hello. I'm DevMap AI, your expert NLP-powered tutor for engineering students. How can I assist you today? Do you have a specific topic or question you'd like help with, or would you like to explore the DevMap platform together? \n\nHere are some options to get us started:\n* Discuss a particular subject or concept\n* Navigate the DevMap roadmaps\n* Practice with quizzes or lectures\n* Explore resources and documentation\n\nWhat sounds interesting to you?"
+      },
+      {
+        "role": "user",
+        "content": "what is python"
+      },
+      {
+        "role": "assistant",
+        "content": "**Python** is a high-level, interpreted programming language that is widely used for various purposes, including:\n\n* Web development\n* Data analysis and science\n* Artificial intelligence and machine learning\n* Automation\n* Scientific computing\n* Education\n\nSome key features of Python include:\n\n* **Easy to learn**: Python has a simple syntax and is relatively easy to read and write.\n* **Flexible**: Python can be used for a wide range of applications, from simple scripts to complex systems.\n* **Large community**: Python has a large and active community, which means there are many resources available for learning and troubleshooting.\n\nHere's a simple \"Hello, World!\" example in Python:\n```python\nprint(\"Hello, World!\")\n```\nThis code prints the string \"Hello, World!\" to the console.\n\nIf you're new to Python, I recommend checking out some online resources, such as:\n\n* The official Python documentation: [https://docs.python.org/3/](https://docs.python.org/3/)\n* Codecademy's Python course: [https://www.codecademy.com/learn/learn-python](https://www.codecademy.com/learn/learn-python)\n* YouTube tutorials by Corey Schafer: [https://www.youtube.com/user/schafer5](https://www.youtube.com/user/schafer5)\n\nWhat would you like to know about Python?"
+      }
+    ],
+    "nitika": [
+      {
+        "role": "user",
+        "content": "hello GPT what's your name"
+      },
+      {
+        "role": "assistant",
+        "content": "Hello, I'm DevMap AI, your expert NLP-powered tutor for engineering students. I'm here to help you navigate the DevMap platform, provide guidance on various engineering topics, and support your learning journey. \n\nTo get started, I can:\n* Help you create a personalized learning roadmap\n* Assist with quizzes and lectures on the DevMap platform\n* Provide explanations and examples on specific engineering topics\n* Suggest relevant YouTube videos and documentation for further learning\n\nWhat would you like to focus on today?"
+      },
+      {
+        "role": "user",
+        "content": "bol Kuchh hello 1 2 3"
+      },
+      {
+        "role": "assistant",
+        "content": "It seems like you're trying to say something, but the message is a bit unclear. As your tutor, I want to help you with any questions or topics you'd like to discuss. \n\nSince you mentioned \"hello\" and some numbers, I'm guessing you might be trying to initiate a conversation or test my response. If that's the case, I'm here and ready to chat!\n\nTo get us started, could you please tell me:\n* What's on your mind?\n* Is there a specific topic you'd like to explore?\n* Do you have any questions or need help with something?\n\nLet's get the conversation started!"
+      }
+    ]
+  },
+  "quiz_history": {},
+  "knowledge_gaps": {},
+  "user_progress": {}
+}
